@@ -1,0 +1,699 @@
+✔ [2/4] Built WorkspaceTest (908ms)
+✔ [3/4] Built WorkspaceTest:c.o (322ms)
+✔ [4/4] Built workspace_test:exe (1.1s)
+Building Challenge
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec lake build Challenge
+⚠ [1197/1198] Replayed Challenge
+warning: Challenge.lean:7:8: declaration uses `sorry`
+Build completed successfully (1198 jobs).
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec /private/tmp/lean4export/.lake/build/bin/lean4export Challenge -- Quot Quot.mk Quot.lift Quot.ind theorem_A propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, theorem_A, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec lake build Solution
+⚠ [1216/1223] Replayed Submission.Reconstruction
+warning: Submission/Reconstruction.lean:108:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sigma, factor, addQ, transP, zeroV, pow_two, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Submission/Reconstruction.lean:108:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sigma, factor, addQ, transP, zeroV, pow_two, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Submission/Reconstruction.lean:108:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sigma, factor, addQ, transP, zeroV, pow_two, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Submission/Reconstruction.lean:108:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sigma, factor, addQ, transP, zeroV, pow_two, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Submission/Reconstruction.lean:108:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sigma, factor, addQ, transP, zeroV, pow_two, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Submission/Reconstruction.lean:108:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sigma, factor, addQ, transP, zeroV, pow_two, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Submission/Reconstruction.lean:108:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sigma, factor, addQ, transP, zeroV, pow_two, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Submission/Reconstruction.lean:108:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sigma, factor, addQ, transP, zeroV, pow_two, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Submission/Reconstruction.lean:108:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sigma, factor, addQ, transP, zeroV, pow_two, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Submission/Reconstruction.lean:108:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sigma, factor, addQ, transP, zeroV, pow_two, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Submission/Reconstruction.lean:108:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sigma, factor, addQ, transP, zeroV, pow_two, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Submission/Reconstruction.lean:108:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [sigma, factor, addQ, transP, zeroV, pow_two, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [1218/1223] Replayed Submission.UnitCertificate
+warning: Submission/UnitCertificate.lean:43:27: This simp argument is unused:
+  MonoidAlgebra.coeff_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def, Finsupp.add_apply,
+    Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def, mulE, invE, oneE, ex, ey, ez, ea, eb, rho,
+    factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:44:4: This simp argument is unused:
+  Finsupp.zero_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, mul_def, inv_def, one_def, mulE, invE, oneE, ex,
+    ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:50:4: This simp argument is unused:
+  show (8 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:51:4: This simp argument is unused:
+  show (10 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:52:4: This simp argument is unused:
+  show (12 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:53:4: This simp argument is unused:
+  show (14 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:54:4: This simp argument is unused:
+  show (16 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:63:4: This simp argument is unused:
+  MonoidAlgebra.one_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.coeff_zero, Finsupp.add_apply,
+    Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def, mulE, invE, oneE, ex, ey, ez, ea, eb, rho,
+    factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:64:42: This simp argument is unused:
+  one_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, mulE, invE,
+    oneE, ex, ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:64:63: This simp argument is unused:
+  oneE
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def,
+    mulE, invE, ex, ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:71:4: This simp argument is unused:
+  show (10 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:72:4: This simp argument is unused:
+  show (12 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:73:4: This simp argument is unused:
+  show (14 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:74:4: This simp argument is unused:
+  show (16 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:75:4: This simp argument is unused:
+  show (17 : ZMod 2) = 1 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:83:4: This simp argument is unused:
+  MonoidAlgebra.one_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.coeff_zero, Finsupp.add_apply,
+    Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def, mulE, invE, oneE, ex, ey, ez, ea, eb, rho,
+    factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:84:42: This simp argument is unused:
+  one_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, mulE, invE,
+    oneE, ex, ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:84:63: This simp argument is unused:
+  oneE
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def,
+    mulE, invE, ex, ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:89:4: This simp argument is unused:
+  show (6 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:90:4: This simp argument is unused:
+  show (8 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:92:4: This simp argument is unused:
+  show (12 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:93:4: This simp argument is unused:
+  show (14 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:94:4: This simp argument is unused:
+  show (16 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:95:4: This simp argument is unused:
+  show (17 : ZMod 2) = 1 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:103:4: This simp argument is unused:
+  MonoidAlgebra.one_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.coeff_zero, Finsupp.add_apply,
+    Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def, mulE, invE, oneE, ex, ey, ez, ea, eb, rho,
+    factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:104:42: This simp argument is unused:
+  one_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, mulE, invE,
+    oneE, ex, ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:104:63: This simp argument is unused:
+  oneE
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def,
+    mulE, invE, ex, ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:110:4: This simp argument is unused:
+  show (8 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:111:4: This simp argument is unused:
+  show (10 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:112:4: This simp argument is unused:
+  show (12 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:113:4: This simp argument is unused:
+  show (14 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:114:4: This simp argument is unused:
+  show (16 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:115:4: This simp argument is unused:
+  show (17 : ZMod 2) = 1 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:130:27: This simp argument is unused:
+  MonoidAlgebra.coeff_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def, Finsupp.add_apply,
+    Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def, mulE, invE, oneE, ex, ey, ez, ea, eb, rho,
+    factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:131:4: This simp argument is unused:
+  Finsupp.zero_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, mul_def, inv_def, one_def, mulE, invE, oneE, ex,
+    ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:137:4: This simp argument is unused:
+  show (8 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:138:4: This simp argument is unused:
+  show (10 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:139:4: This simp argument is unused:
+  show (12 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:140:4: This simp argument is unused:
+  show (14 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:141:4: This simp argument is unused:
+  show (16 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:150:4: This simp argument is unused:
+  MonoidAlgebra.one_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.coeff_zero, Finsupp.add_apply,
+    Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def, mulE, invE, oneE, ex, ey, ez, ea, eb, rho,
+    factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:151:42: This simp argument is unused:
+  one_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, mulE, invE,
+    oneE, ex, ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:151:63: This simp argument is unused:
+  oneE
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def,
+    mulE, invE, ex, ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:156:4: This simp argument is unused:
+  show (6 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:157:4: This simp argument is unused:
+  show (8 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:159:4: This simp argument is unused:
+  show (12 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:160:4: This simp argument is unused:
+  show (14 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:161:4: This simp argument is unused:
+  show (16 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:162:4: This simp argument is unused:
+  show (17 : ZMod 2) = 1 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:170:4: This simp argument is unused:
+  MonoidAlgebra.one_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.coeff_zero, Finsupp.add_apply,
+    Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def, mulE, invE, oneE, ex, ey, ez, ea, eb, rho,
+    factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:171:42: This simp argument is unused:
+  one_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, mulE, invE,
+    oneE, ex, ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:171:63: This simp argument is unused:
+  oneE
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def,
+    mulE, invE, ex, ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:178:4: This simp argument is unused:
+  show (10 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:179:4: This simp argument is unused:
+  show (12 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:180:4: This simp argument is unused:
+  show (14 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:181:4: This simp argument is unused:
+  show (16 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:182:4: This simp argument is unused:
+  show (17 : ZMod 2) = 1 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:190:4: This simp argument is unused:
+  MonoidAlgebra.one_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.coeff_zero, Finsupp.add_apply,
+    Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def, mulE, invE, oneE, ex, ey, ez, ea, eb, rho,
+    factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:191:42: This simp argument is unused:
+  one_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, mulE, invE,
+    oneE, ex, ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:191:63: This simp argument is unused:
+  oneE
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [MonoidAlgebra.coeff_add, MonoidAlgebra.coeff_single, MonoidAlgebra.one_def,
+    MonoidAlgebra.coeff_zero, Finsupp.add_apply, Finsupp.single_apply, Finsupp.zero_apply, mul_def, inv_def, one_def,
+    mulE, invE, ex, ey, ez, ea, eb, rho, factor, addQ, addV, negV, zeroV]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:197:4: This simp argument is unused:
+  show (8 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:198:4: This simp argument is unused:
+  show (10 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (12 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:199:4: This simp argument is unused:
+  show (12 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:200:4: This simp argument is unused:
+  show (14 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:201:4: This simp argument is unused:
+  show (16 : ZMod 2) = 0 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (17 : ZMod 2) = 1 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Submission/UnitCertificate.lean:202:4: This simp argument is unused:
+  show (17 : ZMod 2) = 1 from by decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show (2 : ZMod 2) = 0 from by decide, show (4 : ZMod 2) = 0 from by decide,
+    show (6 : ZMod 2) = 0 from by decide, show (8 : ZMod 2) = 0 from by decide, show (10 : ZMod 2) = 0 from by decide,
+    show (12 : ZMod 2) = 0 from by decide, show (14 : ZMod 2) = 0 from by decide, show (16 : ZMod 2) = 0 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1220/1223] Replayed Submission.Transport
+warning: Submission/Transport.lean:29:63: This simp argument is unused:
+  hab
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [UnitConjecture.u, UnitConjecture.p, UnitConjecture.q, UnitConjecture.r, UnitConjecture.s, map_add,
+    map_mul, map_one, algebra_coe, official_x, official_y, official_z, map_inv, encode_x, encode_y, encode_z, ha, hb,
+    encode_a, encode_b, unitE, polyP, polyQ, polyR, polyS, ex, ey, ez]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (1223 jobs).
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec /private/tmp/lean4export/.lake/build/bin/lean4export Solution -- Quot Quot.mk Quot.lift Quot.ind theorem_A propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, theorem_A, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+WARNING: THIS IS NOT REAL LANDRUN! UNSAFELY RUNNING exec /private/tmp/nanoda_lib/target/release/nanoda_bin /var/folders/zh/sdgyp1m967jc7703v5f9pzw40000gn/T/tmp.Si9gNjHk
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
