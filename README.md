@@ -44,5 +44,5 @@ Log: `receipts/lake-test.log`.
 
 ## License
 
-Apache-2.0. The proof source is derived from the public `trureturing` submission;
+**Apache-2.0 + No Claude Exclusion** (`LicenseRef-Apache-2.0-No-Claude`, see [`LICENSE`](LICENSE)). Excludes Anthropic, Claude, and Claude Code. The proof source is derived from the public `trureturing` submission;
 upstream notices are preserved in `PROVENANCE.md`.
